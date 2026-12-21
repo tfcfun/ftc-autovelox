@@ -887,7 +887,7 @@
   "road_name": "del Turchino",
   "road_ref": "SS456",
   "road_type": "Strada Statale",
-  "segment_id": null,
+  "segment_id": "seg-SS456-AT",
   "week": "2026-W52"
  },
  {

@@ -2,7 +2,7 @@
  "files": {
   "fixed_cameras.json": {
    "count": 55,
-   "sha256": "de4626f85ddb92c9cd27cec518e7c666f00aa214dc87ea7336d316d7e76119e5"
+   "sha256": "2d5115a241a2c41ecc3a08d9b58b9c990da18749d16ab767d8c6845675541d03"
   },
   "mit_devices.json": {
    "count": 4173,
@@ -10,139 +10,139 @@
   },
   "mobile_checks.json": {
    "count": 146,
-   "sha256": "833cb296706e59d84eb8ea7f4aca6234ae12d6ffa9ecd9bc59b5dd0cf6f1c244"
+   "sha256": "03f54d4761aeb42b7aa3b72753a36748ef0fe8acd06bee64f45b044e060b3d02"
   },
   "quarantine.json": {
    "count": 2,
    "sha256": "56cac630896d2ebd4eca088c181d98d24586debfc17005947bbab50bd9828ed8"
   },
   "road_segments.json": {
-   "count": 45,
-   "sha256": "6bc86e9ffa0bebc7878406bf7b5b2ce079bc2de99a5b328fb35e796bbb1548ad"
+   "count": 46,
+   "sha256": "4ced20712c72484ce884f634a821d82a02a46c6ddd50e1eb633c3dcdda553e24"
   }
  },
- "generated_at": "2026-12-21T14:48:14Z",
+ "generated_at": "2026-12-21T16:52:03Z",
  "quarantine_count": 2,
  "regions": {
   "Abruzzo": {
    "quarantined": 0,
    "rows": 21,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:01Z"
+   "updated_at": "2026-12-21T16:37:18Z"
   },
   "Basilicata": {
    "quarantined": 0,
    "rows": 14,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:02Z"
+   "updated_at": "2026-12-21T16:37:19Z"
   },
   "Calabria": {
    "quarantined": 0,
    "rows": 1,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:03Z"
+   "updated_at": "2026-12-21T16:37:20Z"
   },
   "Campania": {
    "quarantined": 0,
    "rows": 0,
    "status": "empty",
-   "updated_at": "2026-12-21T14:28:04Z"
+   "updated_at": "2026-12-21T16:37:20Z"
   },
   "Emilia": {
    "quarantined": 0,
    "rows": 5,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:05Z"
+   "updated_at": "2026-12-21T16:37:21Z"
   },
   "Friuli": {
    "quarantined": 0,
    "rows": 3,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:06Z"
+   "updated_at": "2026-12-21T16:37:22Z"
   },
   "Lazio": {
    "quarantined": 0,
    "rows": 2,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:07Z"
+   "updated_at": "2026-12-21T16:37:22Z"
   },
   "Liguria": {
    "quarantined": 0,
    "rows": 5,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:08Z"
+   "updated_at": "2026-12-21T16:37:23Z"
   },
   "Lombardia": {
    "quarantined": 0,
    "rows": 0,
    "status": "empty",
-   "updated_at": "2026-12-21T14:28:09Z"
+   "updated_at": "2026-12-21T16:37:23Z"
   },
   "Marche": {
    "quarantined": 0,
    "rows": 24,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:10Z"
+   "updated_at": "2026-12-21T16:37:24Z"
   },
   "Molise": {
    "quarantined": 0,
    "rows": 0,
    "status": "empty",
-   "updated_at": "2026-12-21T14:28:11Z"
+   "updated_at": "2026-12-21T16:37:25Z"
   },
   "Piemonte": {
    "quarantined": 0,
    "rows": 25,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:12Z"
+   "updated_at": "2026-12-21T16:37:25Z"
   },
   "Puglia": {
    "quarantined": 0,
    "rows": 3,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:13Z"
+   "updated_at": "2026-12-21T16:37:26Z"
   },
   "Sardegna": {
    "quarantined": 0,
    "rows": 7,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:14Z"
+   "updated_at": "2026-12-21T16:37:27Z"
   },
   "Sicilia": {
    "quarantined": 0,
    "rows": 10,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:15Z"
+   "updated_at": "2026-12-21T16:37:27Z"
   },
   "Toscana": {
    "quarantined": 0,
    "rows": 8,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:16Z"
+   "updated_at": "2026-12-21T16:37:28Z"
   },
   "Trentino": {
    "quarantined": 0,
    "rows": 1,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:17Z"
+   "updated_at": "2026-12-21T16:37:29Z"
   },
   "Umbria": {
    "quarantined": 0,
    "rows": 4,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:19Z"
+   "updated_at": "2026-12-21T16:37:29Z"
   },
   "Valle d'Aosta": {
    "quarantined": 0,
    "rows": 7,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:20Z"
+   "updated_at": "2026-12-21T16:37:30Z"
   },
   "Veneto": {
    "quarantined": 0,
    "rows": 6,
    "status": "ok",
-   "updated_at": "2026-12-21T14:28:21Z"
+   "updated_at": "2026-12-21T16:37:30Z"
   }
  },
  "schema_version": 1,
@@ -153,15 +153,15 @@
    "via": "mirror"
   },
   "polizia_fixed_auto": {
-   "fetched_at": "2026-12-21T14:48:14Z",
+   "fetched_at": "2026-12-21T16:52:03Z",
    "url": "https://www.poliziadistato.it/statics/96/mvpostazionefissaaut_07102025.pdf"
   },
   "polizia_fixed_ord": {
-   "fetched_at": "2026-12-21T14:48:14Z",
+   "fetched_at": "2026-12-21T16:52:03Z",
    "url": "https://www.poliziadistato.it/statics/86/mvpostazionefissaord_27082021.pdf"
   },
   "polizia_mobile": {
-   "fetched_at": "2026-12-21T14:48:14Z",
+   "fetched_at": "2026-12-21T16:52:03Z",
    "valid_from": "2026-12-21",
    "valid_to": "2026-12-27"
   }
