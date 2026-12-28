@@ -1,1608 +1,1608 @@
 [
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-CH-RARaccordoAutost-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-CH-RARaccordoAutost-2026-12-28",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "RA / Raccordo Autostradale Chieti-Pescara",
   "road_ref": null,
   "road_type": "Raccordo Autostradale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-CH-SS16-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-CH-SS16-2026-12-28",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-CH",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-CH-SP656-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-CH-SP656-2026-12-28",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Val Pescara e Chieti",
   "road_ref": "SP656",
   "road_type": "Strada Provinciale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-CH-RARaccordoAutost-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-CH-RARaccordoAutost-2026-12-29",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "RA / Raccordo Autostradale Chieti-Pescara",
   "road_ref": null,
   "road_type": "Raccordo Autostradale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-CH-SS16-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-CH-SS16-2026-12-29",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-CH",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-CH-SP656-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-CH-SP656-2026-12-29",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Val Pescara e Chieti",
   "road_ref": "SP656",
   "road_type": "Strada Provinciale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-CH-RARaccordoAutost-2026-12-23",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-CH-RARaccordoAutost-2026-12-30",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "RA / Raccordo Autostradale Chieti-Pescara",
   "road_ref": null,
   "road_type": "Raccordo Autostradale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-CH-SS16-2026-12-23",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-CH-SS16-2026-12-30",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-CH",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-CH-SP656-2026-12-23",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-CH-SP656-2026-12-30",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Val Pescara e Chieti",
   "road_ref": "SP656",
   "road_type": "Strada Provinciale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-CH-RARaccordoAutost-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-CH-RARaccordoAutost-2026-12-31",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "RA / Raccordo Autostradale Chieti-Pescara",
   "road_ref": null,
   "road_type": "Raccordo Autostradale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-CH-SS16-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-CH-SS16-2026-12-31",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-CH",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-CH-SP656-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-CH-SP656-2026-12-31",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Val Pescara e Chieti",
   "road_ref": "SP656",
   "road_type": "Strada Provinciale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-CH-RARaccordoAutost-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-CH-RARaccordoAutost-2027-01-01",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "RA / Raccordo Autostradale Chieti-Pescara",
   "road_ref": null,
   "road_type": "Raccordo Autostradale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-CH-SS16-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-CH-SS16-2027-01-01",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-CH",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-CH-SP656-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-CH-SP656-2027-01-01",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Val Pescara e Chieti",
   "road_ref": "SP656",
   "road_type": "Strada Provinciale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-CH-RARaccordoAutost-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-CH-RARaccordoAutost-2027-01-02",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "RA / Raccordo Autostradale Chieti-Pescara",
   "road_ref": null,
   "road_type": "Raccordo Autostradale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-CH-SS16-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-CH-SS16-2027-01-02",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-CH",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-CH-SP656-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-CH-SP656-2027-01-02",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Val Pescara e Chieti",
   "road_ref": "SP656",
   "road_type": "Strada Provinciale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-CH-RARaccordoAutost-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-CH-RARaccordoAutost-2027-01-03",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "RA / Raccordo Autostradale Chieti-Pescara",
   "road_ref": null,
   "road_type": "Raccordo Autostradale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-CH-SS16-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-CH-SS16-2027-01-03",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-CH",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-CH-SP656-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-CH-SP656-2027-01-03",
   "province": "CH",
   "region": "Abruzzo",
   "road_name": "Val Pescara e Chieti",
   "road_ref": "SP656",
   "road_type": "Strada Provinciale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-PZ-RA5-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-PZ-RA5-2026-12-28",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Scalo Sicignano-Potenza",
   "road_ref": "RA5",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA5-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-PZ-SS407-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-PZ-SS407-2026-12-28",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Basentana",
   "road_ref": "SS407",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS407-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-PZ-RA5-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-PZ-RA5-2026-12-29",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Scalo Sicignano-Potenza",
   "road_ref": "RA5",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA5-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-PZ-SS407-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-PZ-SS407-2026-12-29",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Basentana",
   "road_ref": "SS407",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS407-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-PZ-RA5-2026-12-23",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-PZ-RA5-2026-12-30",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Scalo Sicignano-Potenza",
   "road_ref": "RA5",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA5-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-PZ-SS407-2026-12-23",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-PZ-SS407-2026-12-30",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Basentana",
   "road_ref": "SS407",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS407-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PZ-RA5-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-PZ-RA5-2026-12-31",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Scalo Sicignano-Potenza",
   "road_ref": "RA5",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA5-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PZ-SS407-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-PZ-SS407-2026-12-31",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Basentana",
   "road_ref": "SS407",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS407-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-PZ-RA5-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-PZ-RA5-2027-01-01",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Scalo Sicignano-Potenza",
   "road_ref": "RA5",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA5-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-PZ-SS407-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-PZ-SS407-2027-01-01",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Basentana",
   "road_ref": "SS407",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS407-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-PZ-RA5-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-PZ-RA5-2027-01-02",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Scalo Sicignano-Potenza",
   "road_ref": "RA5",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA5-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-PZ-SS407-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-PZ-SS407-2027-01-02",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Basentana",
   "road_ref": "SS407",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS407-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-PZ-RA5-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-PZ-RA5-2027-01-03",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Scalo Sicignano-Potenza",
   "road_ref": "RA5",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA5-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-PZ-SS407-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-PZ-SS407-2027-01-03",
   "province": "PZ",
   "region": "Basilicata",
   "road_name": "Basentana",
   "road_ref": "SS407",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS407-PZ",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-CS-A2-2026-12-22",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-RC-SS106-2026-12-28",
+  "province": "RC",
+  "region": "Calabria",
+  "road_name": "Jonica",
+  "road_ref": "SS106",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS106-RC",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-29",
+  "id": "mb-2026W53-RC-SS682-2026-12-29",
+  "province": "RC",
+  "region": "Calabria",
+  "road_name": "Jonio-Tirreno",
+  "road_ref": "SS682",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS682-RC",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-30",
+  "id": "mb-2026W53-CS-AA2delMediterran-2026-12-30",
   "province": "CS",
   "region": "Calabria",
-  "road_name": null,
-  "road_ref": "A2",
+  "road_name": "A / A2 del Mediterraneo",
+  "road_ref": null,
   "road_type": "Autostrada",
-  "segment_id": "seg-A2-CS",
-  "week": "2026-W52"
+  "segment_id": null,
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-PR-AA15ADSMEDESANOE-2026-12-22",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-RC-SS106-2027-01-02",
+  "province": "RC",
+  "region": "Calabria",
+  "road_name": "Jonica",
+  "road_ref": "SS106",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS106-RC",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-03",
+  "id": "mb-2026W53-RC-SS106-2027-01-03",
+  "province": "RC",
+  "region": "Calabria",
+  "road_name": "Jonica",
+  "road_ref": "SS106",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS106-RC",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "mb-2026W53-PR-AA15ADSMEDESANOE-2026-12-28",
   "province": "PR",
   "region": "Emilia",
   "road_name": "A / A15 A.D.S. MEDESANO EST",
   "road_ref": null,
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-PC-SSTangenzialePia-2026-12-23",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-BO-AA1NORDKM231-2026-12-29",
+  "province": "BO",
+  "region": "Emilia",
+  "road_name": "A / A1 NORD KM 231",
+  "road_ref": null,
+  "road_type": "Autostrada",
+  "segment_id": null,
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-29",
+  "id": "mb-2026W53-PC-SSTangenzialePia-2026-12-29",
   "province": "PC",
   "region": "Emilia",
   "road_name": "SS / Tangenziale Piacenza",
   "road_ref": null,
   "road_type": "Strada Statale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PR-AA15ADSMEDESANOE-2026-12-24",
-  "province": "PR",
-  "region": "Emilia",
-  "road_name": "A / A15 A.D.S. MEDESANO EST",
-  "road_ref": null,
-  "road_type": "Autostrada",
-  "segment_id": null,
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-FE-RA8-2026-12-24",
-  "province": "FE",
-  "region": "Emilia",
-  "road_name": "Ferrara-Porto Garibaldi",
-  "road_ref": "RA8",
-  "road_type": "Raccordo Autostradale",
-  "segment_id": "seg-RA8-FE",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-RE-SPSP63Cadelbosco-2026-12-24",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-RE-SPSP63Cadelbosco-2026-12-29",
   "province": "RE",
   "region": "Emilia",
   "road_name": "SP / SP63 Cadelbosco di Sopra",
   "road_ref": null,
   "road_type": "Strada Provinciale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-GO-AA34SUD-2026-12-22",
-  "province": "GO",
-  "region": "Friuli",
-  "road_name": "A / A34 SUD",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-PR-AA15ADSMEDESANOE-2026-12-30",
+  "province": "PR",
+  "region": "Emilia",
+  "road_name": "A / A15 A.D.S. MEDESANO EST",
   "road_ref": null,
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-UD-AA4PALAZZOLODELL-2026-12-23",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-FE-RA8-2026-12-31",
+  "province": "FE",
+  "region": "Emilia",
+  "road_name": "Ferrara-Porto Garibaldi",
+  "road_ref": "RA8",
+  "road_type": "Raccordo Autostradale",
+  "segment_id": "seg-RA8-FE",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "mb-2026W53-UD-AA4PALAZZOLODELL-2026-12-28",
   "province": "UD",
   "region": "Friuli",
   "road_name": "A / A4 PALAZZOLO DELLO STELLA",
   "road_ref": null,
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-UD-AA4PALAZZOLODELL-2026-12-24",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-UD-AA4PALAZZOLODELL-2026-12-29",
   "province": "UD",
   "region": "Friuli",
   "road_name": "A / A4 PALAZZOLO DELLO STELLA",
   "road_ref": null,
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-VT-SS675-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-LT-SS148-2026-12-29",
+  "province": "LT",
+  "region": "Lazio",
+  "road_name": "via Pontina",
+  "road_ref": "SS148",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS148-LT",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-30",
+  "id": "mb-2026W53-VT-SS2-2026-12-30",
   "province": "VT",
   "region": "Lazio",
-  "road_name": "Umbro-Laziale",
-  "road_ref": "SS675",
+  "road_name": "Cassia",
+  "road_ref": "SS2",
   "road_type": "Strada Statale",
-  "segment_id": "seg-SS675-VT",
-  "week": "2026-W52"
+  "segment_id": "seg-SS2-VT",
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-RM-A12-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-RM-A24-2027-01-02",
   "province": "RM",
   "region": "Lazio",
-  "road_name": "ADS ARRONE",
+  "road_name": null,
+  "road_ref": "A24",
+  "road_type": "Autostrada",
+  "segment_id": "seg-A24-RM",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-03",
+  "id": "mb-2026W53-RM-A12-2027-01-03",
+  "province": "RM",
+  "region": "Lazio",
+  "road_name": "Roma - Civitavecchia",
   "road_ref": "A12",
   "road_type": "Autostrada",
   "segment_id": "seg-A12-RM",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-IM-SS1-2026-12-21",
-  "province": "IM",
-  "region": "Liguria",
-  "road_name": "Aurelia",
-  "road_ref": "SS1",
-  "road_type": "Strada Statale",
-  "segment_id": "seg-SS1-IM",
-  "week": "2026-W52"
+  "date": "2027-01-03",
+  "id": "mb-2026W53-LT-SR630-2027-01-03",
+  "province": "LT",
+  "region": "Lazio",
+  "road_name": "Ausonia",
+  "road_ref": "SR630",
+  "road_type": "Strada Regionale",
+  "segment_id": "seg-SR630-LT",
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-GE-AA7-2026-12-22",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-GE-SP1-2027-01-01",
   "province": "GE",
   "region": "Liguria",
-  "road_name": "A / A7",
-  "road_ref": null,
-  "road_type": "Autostrada",
-  "segment_id": null,
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-SP-SS1-2026-12-23",
-  "province": "SP",
-  "region": "Liguria",
   "road_name": "Aurelia",
-  "road_ref": "SS1",
-  "road_type": "Strada Statale",
-  "segment_id": "seg-SS1-SP",
-  "week": "2026-W52"
+  "road_ref": "SP1",
+  "road_type": "Strada Provinciale",
+  "segment_id": "seg-SP1-GE",
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-SV-SS717-2026-12-24",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-SV-A10-2027-01-02",
   "province": "SV",
   "region": "Liguria",
-  "road_name": "di Villanova Albenga",
-  "road_ref": "SS717",
-  "road_type": "Strada Statale",
-  "segment_id": "seg-SS717-SV",
-  "week": "2026-W52"
+  "road_name": "Genova-Ventimiglia",
+  "road_ref": "A10",
+  "road_type": "Autostrada",
+  "segment_id": "seg-A10-SV",
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-IM-SS28-2026-12-27",
-  "province": "IM",
-  "region": "Liguria",
-  "road_name": "del Colle di Nava",
-  "road_ref": "SS28",
-  "road_type": "Strada Statale",
-  "segment_id": "seg-SS28-IM",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-PU-A14-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-PU-A14-2026-12-28",
   "province": "PU",
   "region": "Marche",
   "road_name": "Bologna-Taranto",
   "road_ref": "A14",
   "road_type": "Autostrada",
   "segment_id": "seg-A14-PU",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-AP-RA11-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-AP-RA11-2026-12-28",
   "province": "AP",
   "region": "Marche",
   "road_name": "Ascoli-Porto d'Ascoli",
   "road_ref": "RA11",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA11-AP",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-AN-SS16-2026-12-21",
-  "province": "AN",
-  "region": "Marche",
-  "road_name": "Adriatica",
-  "road_ref": "SS16",
-  "road_type": "Strada Statale",
-  "segment_id": "seg-SS16-AN",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-PU-A14-2026-12-22",
-  "province": "PU",
-  "region": "Marche",
-  "road_name": "Bologna-Taranto",
-  "road_ref": "A14",
-  "road_type": "Autostrada",
-  "segment_id": "seg-A14-PU",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-AP-RA11-2026-12-22",
-  "province": "AP",
-  "region": "Marche",
-  "road_name": "Ascoli-Porto d'Ascoli",
-  "road_ref": "RA11",
-  "road_type": "Raccordo Autostradale",
-  "segment_id": "seg-RA11-AP",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-AN-SS16-2026-12-22",
-  "province": "AN",
-  "region": "Marche",
-  "road_name": "Adriatica",
-  "road_ref": "SS16",
-  "road_type": "Strada Statale",
-  "segment_id": "seg-SS16-AN",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-PU-A14-2026-12-23",
-  "province": "PU",
-  "region": "Marche",
-  "road_name": "Bologna-Taranto",
-  "road_ref": "A14",
-  "road_type": "Autostrada",
-  "segment_id": "seg-A14-PU",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-AP-RA11-2026-12-23",
-  "province": "AP",
-  "region": "Marche",
-  "road_name": "Ascoli-Porto d'Ascoli",
-  "road_ref": "RA11",
-  "road_type": "Raccordo Autostradale",
-  "segment_id": "seg-RA11-AP",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-FM-SS16-2026-12-23",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-FM-SS16-2026-12-28",
   "province": "FM",
   "region": "Marche",
   "road_name": null,
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-FM",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-PU-SP423-2026-12-23",
-  "province": "PU",
-  "region": "Marche",
-  "road_name": "Urbinate",
-  "road_ref": "SP423",
-  "road_type": "Strada Provinciale",
-  "segment_id": "seg-SP423-PU",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PU-A14-2026-12-24",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-PU-A14-2026-12-29",
   "province": "PU",
   "region": "Marche",
   "road_name": "Bologna-Taranto",
   "road_ref": "A14",
   "road_type": "Autostrada",
   "segment_id": "seg-A14-PU",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-AP-RA11-2026-12-24",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-AP-RA11-2026-12-29",
   "province": "AP",
   "region": "Marche",
   "road_name": "Ascoli-Porto d'Ascoli",
   "road_ref": "RA11",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA11-AP",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PU-SS16-2026-12-24",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-PU-SS16-2026-12-29",
   "province": "PU",
   "region": "Marche",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-PU",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PU-SP423-2026-12-24",
-  "province": "PU",
-  "region": "Marche",
-  "road_name": "Urbinate",
-  "road_ref": "SP423",
-  "road_type": "Strada Provinciale",
-  "segment_id": "seg-SP423-PU",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-PU-A14-2026-12-25",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-PU-A14-2026-12-30",
   "province": "PU",
   "region": "Marche",
   "road_name": "Bologna-Taranto",
   "road_ref": "A14",
   "road_type": "Autostrada",
   "segment_id": "seg-A14-PU",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-AP-RA11-2026-12-25",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-AP-RA11-2026-12-30",
   "province": "AP",
   "region": "Marche",
   "road_name": "Ascoli-Porto d'Ascoli",
   "road_ref": "RA11",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA11-AP",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-AN-SS16-2026-12-25",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-FM-SS16-2026-12-30",
+  "province": "FM",
+  "region": "Marche",
+  "road_name": null,
+  "road_ref": "SS16",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS16-FM",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-30",
+  "id": "mb-2026W53-PU-SP423-2026-12-30",
+  "province": "PU",
+  "region": "Marche",
+  "road_name": "Urbinate",
+  "road_ref": "SP423",
+  "road_type": "Strada Provinciale",
+  "segment_id": "seg-SP423-PU",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "mb-2026W53-PU-A14-2026-12-31",
+  "province": "PU",
+  "region": "Marche",
+  "road_name": "Bologna-Taranto",
+  "road_ref": "A14",
+  "road_type": "Autostrada",
+  "segment_id": "seg-A14-PU",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "mb-2026W53-AP-RA11-2026-12-31",
+  "province": "AP",
+  "region": "Marche",
+  "road_name": "Ascoli-Porto d'Ascoli",
+  "road_ref": "RA11",
+  "road_type": "Raccordo Autostradale",
+  "segment_id": "seg-RA11-AP",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "mb-2026W53-PU-SS16-2026-12-31",
+  "province": "PU",
+  "region": "Marche",
+  "road_name": "Adriatica",
+  "road_ref": "SS16",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS16-PU",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "mb-2026W53-PU-SP423-2026-12-31",
+  "province": "PU",
+  "region": "Marche",
+  "road_name": "Urbinate",
+  "road_ref": "SP423",
+  "road_type": "Strada Provinciale",
+  "segment_id": "seg-SP423-PU",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "mb-2026W53-PU-A14-2027-01-01",
+  "province": "PU",
+  "region": "Marche",
+  "road_name": "Bologna-Taranto",
+  "road_ref": "A14",
+  "road_type": "Autostrada",
+  "segment_id": "seg-A14-PU",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "mb-2026W53-AP-RA11-2027-01-01",
+  "province": "AP",
+  "region": "Marche",
+  "road_name": "Ascoli-Porto d'Ascoli",
+  "road_ref": "RA11",
+  "road_type": "Raccordo Autostradale",
+  "segment_id": "seg-RA11-AP",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "mb-2026W53-PU-SS16-2027-01-01",
+  "province": "PU",
+  "region": "Marche",
+  "road_name": "Adriatica",
+  "road_ref": "SS16",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS16-PU",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "mb-2026W53-PU-SP423-2027-01-01",
+  "province": "PU",
+  "region": "Marche",
+  "road_name": "Urbinate",
+  "road_ref": "SP423",
+  "road_type": "Strada Provinciale",
+  "segment_id": "seg-SP423-PU",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "mb-2026W53-PU-A14-2027-01-02",
+  "province": "PU",
+  "region": "Marche",
+  "road_name": "Bologna-Taranto",
+  "road_ref": "A14",
+  "road_type": "Autostrada",
+  "segment_id": "seg-A14-PU",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "mb-2026W53-AP-RA11-2027-01-02",
+  "province": "AP",
+  "region": "Marche",
+  "road_name": "Ascoli-Porto d'Ascoli",
+  "road_ref": "RA11",
+  "road_type": "Raccordo Autostradale",
+  "segment_id": "seg-RA11-AP",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "mb-2026W53-AN-SS16-2027-01-02",
   "province": "AN",
   "region": "Marche",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-AN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-PU-SP423-2026-12-25",
-  "province": "PU",
-  "region": "Marche",
-  "road_name": "Urbinate",
-  "road_ref": "SP423",
-  "road_type": "Strada Provinciale",
-  "segment_id": "seg-SP423-PU",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-PU-A14-2026-12-26",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-PU-A14-2027-01-03",
   "province": "PU",
   "region": "Marche",
   "road_name": "Bologna-Taranto",
   "road_ref": "A14",
   "road_type": "Autostrada",
   "segment_id": "seg-A14-PU",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-AP-RA11-2026-12-26",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-AP-RA11-2027-01-03",
   "province": "AP",
   "region": "Marche",
   "road_name": "Ascoli-Porto d'Ascoli",
   "road_ref": "RA11",
   "road_type": "Raccordo Autostradale",
   "segment_id": "seg-RA11-AP",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-PU-SS16-2026-12-26",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-PU-SS16-2027-01-03",
   "province": "PU",
   "region": "Marche",
   "road_name": "Adriatica",
   "road_ref": "SS16",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS16-PU",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-PU-A14-2026-12-27",
-  "province": "PU",
-  "region": "Marche",
-  "road_name": "Bologna-Taranto",
-  "road_ref": "A14",
-  "road_type": "Autostrada",
-  "segment_id": "seg-A14-PU",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-AP-RA11-2026-12-27",
-  "province": "AP",
-  "region": "Marche",
-  "road_name": "Ascoli-Porto d'Ascoli",
-  "road_ref": "RA11",
-  "road_type": "Raccordo Autostradale",
-  "segment_id": "seg-RA11-AP",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-PU-SS16-2026-12-27",
-  "province": "PU",
-  "region": "Marche",
-  "road_name": "Adriatica",
-  "road_ref": "SS16",
-  "road_type": "Strada Statale",
-  "segment_id": "seg-SS16-PU",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-CN-A6-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-CN-A6-2026-12-28",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Torino-Savona",
   "road_ref": "A6",
   "road_type": "Autostrada",
   "segment_id": "seg-A6-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-CN-SS20-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-CN-SS20-2026-12-28",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Colle di Tenda e di Valle Roja",
   "road_ref": "SS20",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS20-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-CN-SP12-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-CN-SP12-2026-12-28",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Fondovalle Tanaro",
   "road_ref": "SP12",
   "road_type": "Strada Provinciale",
   "segment_id": "seg-SP12-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-CN-A6-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-CN-A6-2026-12-29",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Torino-Savona",
   "road_ref": "A6",
   "road_type": "Autostrada",
   "segment_id": "seg-A6-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-CN-SS20-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-CN-SS20-2026-12-29",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Colle di Tenda e di Valle Roja",
   "road_ref": "SS20",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS20-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-AT-SS456-2026-12-22",
-  "province": "AT",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-VB-SSSS33delSempion-2026-12-29",
+  "province": "VB",
   "region": "Piemonte",
-  "road_name": "del Turchino",
-  "road_ref": "SS456",
+  "road_name": "SS / SS/33 del Sempione",
+  "road_ref": null,
   "road_type": "Strada Statale",
-  "segment_id": "seg-SS456-AT",
-  "week": "2026-W52"
+  "segment_id": null,
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-CN-SP12-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-CN-SP12-2026-12-29",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Fondovalle Tanaro",
   "road_ref": "SP12",
   "road_type": "Strada Provinciale",
   "segment_id": "seg-SP12-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-CN-A6-2026-12-23",
-  "province": "CN",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-VC-A4-2026-12-30",
+  "province": "VC",
   "region": "Piemonte",
-  "road_name": "Torino-Savona",
-  "road_ref": "A6",
+  "road_name": "Torino-Trieste",
+  "road_ref": "A4",
   "road_type": "Autostrada",
-  "segment_id": "seg-A6-CN",
-  "week": "2026-W52"
+  "segment_id": "seg-A4-VC",
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-AT-SS10-2026-12-23",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-AT-SS10-2026-12-30",
   "province": "AT",
   "region": "Piemonte",
   "road_name": "Padana Inferiore",
   "road_ref": "SS10",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS10-AT",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-CN-SP12-2026-12-23",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-CN-SP12-2026-12-30",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Fondovalle Tanaro",
   "road_ref": "SP12",
   "road_type": "Strada Provinciale",
   "segment_id": "seg-SP12-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-CN-A6-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-CN-A6-2026-12-31",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Torino-Savona",
   "road_ref": "A6",
   "road_type": "Autostrada",
   "segment_id": "seg-A6-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-CN-A33-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-CN-A33-2026-12-31",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Asti-Cuneo",
   "road_ref": "A33",
   "road_type": "Autostrada",
   "segment_id": "seg-A33-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-CN-SS21-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-CN-SS21-2026-12-31",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "del Colle della Maddalena",
   "road_ref": "SS21",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS21-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-CN-SP12-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-CN-SP12-2026-12-31",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Fondovalle Tanaro",
   "road_ref": "SP12",
   "road_type": "Strada Provinciale",
   "segment_id": "seg-SP12-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-CN-A6-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-CN-A6-2027-01-01",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Torino-Savona",
   "road_ref": "A6",
   "road_type": "Autostrada",
   "segment_id": "seg-A6-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-AT-SS10-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-AT-SS10-2027-01-01",
   "province": "AT",
   "region": "Piemonte",
   "road_name": "Padana Inferiore",
   "road_ref": "SS10",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS10-AT",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-CN-SP12-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-CN-SP12-2027-01-01",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Fondovalle Tanaro",
   "road_ref": "SP12",
   "road_type": "Strada Provinciale",
   "segment_id": "seg-SP12-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-CN-SP661-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-CN-SP661-2027-01-01",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "delle Langhe",
   "road_ref": "SP661",
   "road_type": "Strada Provinciale",
   "segment_id": "seg-SP661-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-CN-A6-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-CN-A6-2027-01-02",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Torino-Savona",
   "road_ref": "A6",
   "road_type": "Autostrada",
   "segment_id": "seg-A6-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-CN-SS20-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-CN-SS20-2027-01-02",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Colle di Tenda e di Valle Roja",
   "road_ref": "SS20",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS20-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-CN-SP12-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-CN-SP12-2027-01-02",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Fondovalle Tanaro",
   "road_ref": "SP12",
   "road_type": "Strada Provinciale",
   "segment_id": "seg-SP12-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-CN-A6-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-CN-A6-2027-01-03",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Torino-Savona",
   "road_ref": "A6",
   "road_type": "Autostrada",
   "segment_id": "seg-A6-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-CN-SS20-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-CN-SS20-2027-01-03",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Colle di Tenda e di Valle Roja",
   "road_ref": "SS20",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS20-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-CN-SS231-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-CN-SS231-2027-01-03",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "di Santa Vittoria",
   "road_ref": "SS231",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS231-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-CN-SP12-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-CN-SP12-2027-01-03",
   "province": "CN",
   "region": "Piemonte",
   "road_name": "Fondovalle Tanaro",
   "road_ref": "SP12",
   "road_type": "Strada Provinciale",
   "segment_id": "seg-SP12-CN",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-LE-SSSS101LECCEGALL-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-LE-SSSS101LECCEGALL-2026-12-28",
   "province": "LE",
   "region": "Puglia",
   "road_name": "SS / SS101 LECCE -GALLIPOLI",
   "road_ref": null,
   "road_type": "Strada Statale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-LE-SSSS101LECCEGALL-2026-12-22",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-LE-SSSS101LECCEGALL-2026-12-30",
   "province": "LE",
   "region": "Puglia",
   "road_name": "SS / SS101 LECCE -GALLIPOLI",
   "road_ref": null,
   "road_type": "Strada Statale",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-BA-SS16-2026-12-23",
-  "province": "BA",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-BR-SSSS379EGNAZIA-2026-12-31",
+  "province": "BR",
   "region": "Puglia",
-  "road_name": "Adriatica",
-  "road_ref": "SS16",
+  "road_name": "SS / SS379 EGNAZIA",
+  "road_ref": null,
   "road_type": "Strada Statale",
-  "segment_id": "seg-SS16-BA",
-  "week": "2026-W52"
+  "segment_id": null,
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-OR-SS131-2026-12-21",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-FG-SS688-2027-01-02",
+  "province": "FG",
+  "region": "Puglia",
+  "road_name": "di Mattinata",
+  "road_ref": "SS688",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS688-FG",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "mb-2026W53-OR-SS131-2026-12-28",
   "province": "OR",
   "region": "Sardegna",
   "road_name": "Carlo Felice",
   "road_ref": "SS131",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS131-OR",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-NU-SS389-2026-12-22",
-  "province": "NU",
-  "region": "Sardegna",
-  "road_name": "di Buddusò e del Correboi",
-  "road_ref": "SS389",
-  "road_type": "Strada Statale",
-  "segment_id": "seg-SS389-NU",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-CA-SP2-2026-12-22",
-  "province": "CA",
-  "region": "Sardegna",
-  "road_name": "Pedemontana",
-  "road_ref": "SP2",
-  "road_type": "Strada Provinciale",
-  "segment_id": "seg-SP2-CA",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-CA-SS131-2026-12-23",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-CA-SS131-2026-12-29",
   "province": "CA",
   "region": "Sardegna",
   "road_name": "Carlo Felice",
   "road_ref": "SS131",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS131-CA",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-OR-SS131-2026-12-24",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-NU-SS125-2026-12-30",
+  "province": "NU",
+  "region": "Sardegna",
+  "road_name": "Orientale Sarda",
+  "road_ref": "SS125",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS125-NU",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "mb-2026W53-OR-SS131-2026-12-31",
   "province": "OR",
   "region": "Sardegna",
   "road_name": "Carlo Felice",
   "road_ref": "SS131",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS131-OR",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-SS-SS131-2026-12-26",
-  "province": "SS",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-CA-SS131-2027-01-01",
+  "province": "CA",
   "region": "Sardegna",
   "road_name": "Carlo Felice",
   "road_ref": "SS131",
   "road_type": "Strada Statale",
-  "segment_id": "seg-SS131-SS",
-  "week": "2026-W52"
+  "segment_id": "seg-SS131-CA",
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-NU-SS131-2026-12-27",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-NU-SS131-2027-01-02",
   "province": "NU",
   "region": "Sardegna",
   "road_name": "Carlo Felice",
   "road_ref": "SS131",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS131-NU",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-ME-AA18-2026-12-21",
-  "province": "ME",
-  "region": "Sicilia",
-  "road_name": "A / A/18",
-  "road_ref": null,
-  "road_type": "Autostrada",
-  "segment_id": null,
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-AG-SS115-2026-12-21",
-  "province": "AG",
-  "region": "Sicilia",
-  "road_name": "Sud Occidentale Sicula",
-  "road_ref": "SS115",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-OR-SS131-2027-01-03",
+  "province": "OR",
+  "region": "Sardegna",
+  "road_name": "Carlo Felice",
+  "road_ref": "SS131",
   "road_type": "Strada Statale",
-  "segment_id": "seg-SS115-AG",
-  "week": "2026-W52"
+  "segment_id": "seg-SS131-OR",
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-PA-A20-2026-12-22",
-  "province": "PA",
-  "region": "Sicilia",
-  "road_name": "Messina-Palermo",
-  "road_ref": "A20",
-  "road_type": "Autostrada",
-  "segment_id": "seg-A20-PA",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-TP-A29-2026-12-23",
-  "province": "TP",
-  "region": "Sicilia",
-  "road_name": "Palermo- Mazara del Vallo",
-  "road_ref": "A29",
-  "road_type": "Autostrada",
-  "segment_id": "seg-A29-TP",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-RG-SS115-2026-12-23",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-RG-SSSS115-2026-12-28",
   "province": "RG",
   "region": "Sicilia",
-  "road_name": null,
-  "road_ref": "SS115",
+  "road_name": "SS / SS115",
+  "road_ref": null,
   "road_type": "Strada Statale",
-  "segment_id": "seg-SS115-RG",
-  "week": "2026-W52"
+  "segment_id": null,
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PA-A20-2026-12-24",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-PA-SS20-2026-12-29",
+  "province": "PA",
+  "region": "Sicilia",
+  "road_name": null,
+  "road_ref": "SS20",
+  "road_type": "Strada Statale",
+  "segment_id": null,
+  "week": "2026-W53"
+ },
+ {
+  "date": "2026-12-30",
+  "id": "mb-2026W53-PA-A20-2026-12-30",
   "province": "PA",
   "region": "Sicilia",
   "road_name": "Messina-Palermo",
   "road_ref": "A20",
   "road_type": "Autostrada",
   "segment_id": "seg-A20-PA",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-AG-SS640-2026-12-24",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-AG-SS640-2026-12-30",
   "province": "AG",
   "region": "Sicilia",
   "road_name": "di Porto Empedocle",
   "road_ref": "SS640",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS640-AG",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-TP-A29-2026-12-25",
-  "province": "TP",
-  "region": "Sicilia",
-  "road_name": "Palermo- Mazara del Vallo",
-  "road_ref": "A29",
-  "road_type": "Autostrada",
-  "segment_id": "seg-A29-TP",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-AG-SS115-2026-12-26",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-AG-SS115-2026-12-31",
   "province": "AG",
   "region": "Sicilia",
   "road_name": "Sud Occidentale Sicula",
   "road_ref": "SS115",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS115-AG",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-AG-SS640-2026-12-27",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-AG-SS115-2027-01-02",
+  "province": "AG",
+  "region": "Sicilia",
+  "road_name": "Sud Occidentale Sicula",
+  "road_ref": "SS115",
+  "road_type": "Strada Statale",
+  "segment_id": "seg-SS115-AG",
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-03",
+  "id": "mb-2026W53-AG-SS640-2027-01-03",
   "province": "AG",
   "region": "Sicilia",
   "road_name": "di Porto Empedocle",
   "road_ref": "SS640",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS640-AG",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-PT-A11-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-PT-A11-2026-12-28",
   "province": "PT",
   "region": "Toscana",
   "road_name": "Firenze -Pisa Nord",
   "road_ref": "A11",
   "road_type": "Autostrada",
   "segment_id": "seg-A11-PT",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-PI-RARA18SGCFIPILI-2026-12-21",
-  "province": "PI",
-  "region": "Toscana",
-  "road_name": "RA / RA18-SGC FI-PI-LI",
-  "road_ref": null,
-  "road_type": "Raccordo Autostradale",
-  "segment_id": null,
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-PT-A11-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-PT-A11-2026-12-29",
   "province": "PT",
   "region": "Toscana",
   "road_name": "Firenze -Pisa Nord",
   "road_ref": "A11",
   "road_type": "Autostrada",
   "segment_id": "seg-A11-PT",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-PT-A11-2026-12-23",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-PT-A11-2026-12-30",
   "province": "PT",
   "region": "Toscana",
   "road_name": "Firenze -Pisa Nord",
   "road_ref": "A11",
   "road_type": "Autostrada",
   "segment_id": "seg-A11-PT",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PT-A11-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-PT-A11-2026-12-31",
   "province": "PT",
   "region": "Toscana",
   "road_name": "Firenze -Pisa Nord",
   "road_ref": "A11",
   "road_type": "Autostrada",
   "segment_id": "seg-A11-PT",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-PT-A11-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-PT-A11-2027-01-01",
   "province": "PT",
   "region": "Toscana",
   "road_name": "Firenze -Pisa Nord",
   "road_ref": "A11",
   "road_type": "Autostrada",
   "segment_id": "seg-A11-PT",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-FI-A1-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-FI-A1-2027-01-02",
   "province": "FI",
   "region": "Toscana",
   "road_name": "Milano-Napoli",
   "road_ref": "A1",
   "road_type": "Autostrada",
   "segment_id": "seg-A1-FI",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-PT-A11-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-PT-A11-2027-01-03",
   "province": "PT",
   "region": "Toscana",
   "road_name": "Firenze -Pisa Nord",
   "road_ref": "A11",
   "road_type": "Autostrada",
   "segment_id": "seg-A11-PT",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-BZ-SS12-2026-12-22",
-  "province": "BZ",
-  "region": "Trentino",
-  "road_name": "del Brennero",
-  "road_ref": "SS12",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-PG-SS3-2026-12-28",
+  "province": "PG",
+  "region": "Umbria",
+  "road_name": "KM 145 PIETRAROSSA",
+  "road_ref": "SS3",
   "road_type": "Strada Statale",
-  "segment_id": "seg-SS12-BZ",
-  "week": "2026-W52"
+  "segment_id": "seg-SS3-PG",
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-PG-SS3-2026-12-21",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-PG-SSSS3BISKM86PONT-2026-12-31",
+  "province": "PG",
+  "region": "Umbria",
+  "road_name": "SS / SS 3 BIS KM 86 PONTE PATTOLI",
+  "road_ref": null,
+  "road_type": "Strada Statale",
+  "segment_id": null,
+  "week": "2026-W53"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "mb-2026W53-PG-SS3-2027-01-01",
   "province": "PG",
   "region": "Umbria",
   "road_name": "BIS Deruta",
   "road_ref": "SS3",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS3-PG",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-PG-SS3-2026-12-23",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-PG-SSSS3BISKM22ACQU-2027-01-02",
   "province": "PG",
   "region": "Umbria",
-  "road_name": "BIS Umbertide",
-  "road_ref": "SS3",
-  "road_type": "Strada Statale",
-  "segment_id": "seg-SS3-PG",
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PG-RAKM46CORCIANO-2026-12-24",
-  "province": "PG",
-  "region": "Umbria",
-  "road_name": "RA / KM. 46 - CORCIANO",
+  "road_name": "SS / SS 3 BIS KM 22 ACQUASPARTA",
   "road_ref": null,
-  "road_type": "Raccordo Autostradale",
-  "segment_id": null,
-  "week": "2026-W52"
- },
- {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-PG-SS3-2026-12-25",
-  "province": "PG",
-  "region": "Umbria",
-  "road_name": "Flaminia",
-  "road_ref": "SS3",
   "road_type": "Strada Statale",
-  "segment_id": "seg-SS3-PG",
-  "week": "2026-W52"
+  "segment_id": null,
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-AO-A5-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-AO-A5-2026-12-28",
   "province": "AO",
   "region": "Valle d'Aosta",
   "road_name": "Torino-Aosta",
   "road_ref": "A5",
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-AO-A5-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-AO-A5-2026-12-29",
   "province": "AO",
   "region": "Valle d'Aosta",
   "road_name": "Torino-Aosta",
   "road_ref": "A5",
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-23",
-  "id": "mb-2026W52-AO-A5-2026-12-23",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-AO-A5-2026-12-30",
   "province": "AO",
   "region": "Valle d'Aosta",
   "road_name": "Torino-Aosta",
   "road_ref": "A5",
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-AO-A5-2026-12-24",
+  "date": "2026-12-31",
+  "id": "mb-2026W53-AO-A5-2026-12-31",
   "province": "AO",
   "region": "Valle d'Aosta",
   "road_name": "Torino-Aosta",
   "road_ref": "A5",
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-25",
-  "id": "mb-2026W52-AO-A5-2026-12-25",
+  "date": "2027-01-01",
+  "id": "mb-2026W53-AO-A5-2027-01-01",
   "province": "AO",
   "region": "Valle d'Aosta",
   "road_name": "Torino-Aosta",
   "road_ref": "A5",
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-AO-A5-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-AO-A5-2027-01-02",
   "province": "AO",
   "region": "Valle d'Aosta",
   "road_name": "Torino-Aosta",
   "road_ref": "A5",
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-AO-A5-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-AO-A5-2027-01-03",
   "province": "AO",
   "region": "Valle d'Aosta",
   "road_name": "Torino-Aosta",
   "road_ref": "A5",
   "road_type": "Autostrada",
   "segment_id": null,
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-21",
-  "id": "mb-2026W52-VR-A22-2026-12-21",
+  "date": "2026-12-28",
+  "id": "mb-2026W53-VR-A22-2026-12-28",
   "province": "VR",
   "region": "Veneto",
   "road_name": "Brennero-Modena",
   "road_ref": "A22",
   "road_type": "Autostrada",
   "segment_id": "seg-A22-VR",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-VE-A4-2026-12-22",
+  "date": "2026-12-29",
+  "id": "mb-2026W53-VE-A4-2026-12-29",
   "province": "VE",
   "region": "Veneto",
   "road_name": "Torino-Trieste",
   "road_ref": "A4",
   "road_type": "Autostrada",
   "segment_id": "seg-A4-VE",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-22",
-  "id": "mb-2026W52-RO-SS434-2026-12-22",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-RO-SS434-2026-12-30",
   "province": "RO",
   "region": "Veneto",
   "road_name": "Transpolesana",
   "road_ref": "SS434",
   "road_type": "Strada Statale",
   "segment_id": "seg-SS434-RO",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-24",
-  "id": "mb-2026W52-PD-A4-2026-12-24",
+  "date": "2026-12-30",
+  "id": "mb-2026W53-PD-SP47-2026-12-30",
   "province": "PD",
   "region": "Veneto",
-  "road_name": "Torino-Trieste",
-  "road_ref": "A4",
-  "road_type": "Autostrada",
-  "segment_id": "seg-A4-PD",
-  "week": "2026-W52"
+  "road_name": "Tangenziale Limena",
+  "road_ref": "SP47",
+  "road_type": "Strada Provinciale",
+  "segment_id": "seg-SP47-PD",
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-26",
-  "id": "mb-2026W52-VE-A4-2026-12-26",
+  "date": "2027-01-02",
+  "id": "mb-2026W53-VE-A4-2027-01-02",
   "province": "VE",
   "region": "Veneto",
   "road_name": "Torino-Trieste",
   "road_ref": "A4",
   "road_type": "Autostrada",
   "segment_id": "seg-A4-VE",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  {
-  "date": "2026-12-27",
-  "id": "mb-2026W52-VE-A4-2026-12-27",
+  "date": "2027-01-03",
+  "id": "mb-2026W53-VE-A4-2027-01-03",
   "province": "VE",
   "region": "Veneto",
   "road_name": "Torino-Trieste",
   "road_ref": "A4",
   "road_type": "Autostrada",
   "segment_id": "seg-A4-VE",
-  "week": "2026-W52"
+  "week": "2026-W53"
  }
 ]
