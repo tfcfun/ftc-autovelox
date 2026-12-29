@@ -102,6 +102,7 @@ struct RouteView: View {
                     }
                 }
             }
+            .refreshable { await provider.refresh() }
             .navigationTitle("Percorso")
             .toolbar {
                 ToolbarItem(placement: .principal) {

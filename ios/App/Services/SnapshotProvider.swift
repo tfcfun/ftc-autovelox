@@ -90,35 +90,60 @@ final class SnapshotProvider {
         guard !isRefreshing else { return }
         isRefreshing = true
         defer { isRefreshing = false }
-        let names = ["index.json", "fixed_cameras.json", "mobile_checks.json",
-                     "road_segments.json", "mit_devices.json", "quarantine.json"]
-        let staging = FileManager.default.temporaryDirectory
-            .appendingPathComponent(UUID().uuidString, isDirectory: true)
         do {
-            try FileManager.default.createDirectory(at: staging, withIntermediateDirectories: true)
-            for name in names {
-                let (data, response) = try await URLSession.shared.data(
-                    from: remoteBase.appending(path: name))
-                if let http = response as? HTTPURLResponse, http.statusCode != 200 {
-                    throw URLError(.badServerResponse)
-                }
-                try data.write(to: staging.appendingPathComponent(name))
+            do {
+                try await download(retry: false)
+            } catch {
+                try await Task.sleep(for: .seconds(1))
+                try await download(retry: true)
             }
-            let candidate = try Snapshot.load(from: staging)  // validate before adopting
-            try? FileManager.default.removeItem(at: cacheDirectory)
-            try FileManager.default.createDirectory(
-                at: cacheDirectory.deletingLastPathComponent(),
-                withIntermediateDirectories: true)
-            try FileManager.default.moveItem(at: staging, to: cacheDirectory)
-            snapshot = candidate
             errorMessage = nil
             didRefreshFail = false
+        } catch is CancellationError {
+            return
         } catch {
-            // The previously loaded snapshot is retained deliberately, and a
-            // failed refresh is only worth mentioning when the data the user is
-            // actually looking at has gone stale. Saying "update failed" while
-            // showing a current week reads as breakage when nothing is broken.
             didRefreshFail = true
+            errorMessage = error.localizedDescription
         }
+    }
+
+    private func download(retry: Bool) async throws {
+        let manager = FileManager.default
+        let parent = cacheDirectory.deletingLastPathComponent()
+        let staging = parent.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        try manager.createDirectory(at: staging, withIntermediateDirectories: true)
+        defer { try? manager.removeItem(at: staging) }
+
+        // A CDN rollout can briefly mix two releases. On retry bypass stale edges.
+        let token = UUID().uuidString
+        func fetch(_ name: String) async throws -> Data {
+            var url = remoteBase.appending(path: name)
+            if retry { url.append(queryItems: [URLQueryItem(name: "retry", value: token)]) }
+            let request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData,
+                                     timeoutInterval: 20)
+            let (data, response) = try await URLSession.shared.data(for: request)
+            guard (response as? HTTPURLResponse)?.statusCode == 200 else {
+                throw URLError(.badServerResponse)
+            }
+            return data
+        }
+
+        let index = try await fetch("index.json")
+        let manifest = try JSONDecoder().decode(SnapshotManifest.self, from: index)
+        try index.write(to: staging.appendingPathComponent("index.json"))
+        for name in ["fixed_cameras.json", "mobile_checks.json", "road_segments.json",
+                     "mit_devices.json", "quarantine.json"] {
+            let data = try await fetch(name)
+            try manifest.verify(data, named: name)
+            try data.write(to: staging.appendingPathComponent(name))
+        }
+        let candidate = try Snapshot.load(from: staging)
+        try Task.checkCancellation()
+        if manager.fileExists(atPath: cacheDirectory.path) {
+            _ = try manager.replaceItemAt(cacheDirectory, withItemAt: staging)
+        } else {
+            try manager.moveItem(at: staging, to: cacheDirectory)
+        }
+        snapshot = candidate
     }
 }

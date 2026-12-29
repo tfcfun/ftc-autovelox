@@ -1,4 +1,18 @@
 import Foundation
+import CryptoKit
+
+/// Only network downloads must have a manifest. Older bundled seeds still load.
+public struct SnapshotManifest: Decodable, Sendable {
+    private struct Entry: Decodable, Sendable { let sha256: String }
+    private let files: [String: Entry]
+
+    public func verify(_ data: Data, named name: String) throws {
+        let digest = SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
+        guard files[name]?.sha256 == digest else {
+            throw SnapshotError.malformed("digest mismatch: \(name)")
+        }
+    }
+}
 
 public struct Coordinate: Equatable, Sendable {
     public let lat: Double

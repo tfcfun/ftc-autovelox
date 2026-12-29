@@ -7,6 +7,14 @@ final class SnapshotTests: XCTestCase {
         return try XCTUnwrap(base).appendingPathComponent("snapshot")
     }
 
+    func testRejectsMixedPublicationAndMissingDigest() throws {
+        let data = Data(#"{"files":{"mit_devices.json":{"sha256":"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"}}}"#.utf8)
+        let manifest = try JSONDecoder().decode(SnapshotManifest.self, from: data)
+        XCTAssertNoThrow(try manifest.verify(Data("abc".utf8), named: "mit_devices.json"))
+        XCTAssertThrowsError(try manifest.verify(Data("old".utf8), named: "mit_devices.json"))
+        XCTAssertThrowsError(try manifest.verify(Data("abc".utf8), named: "mobile_checks.json"))
+    }
+
     func testDecodesTheFixtureSnapshot() throws {
         let snapshot = try Snapshot.load(from: fixtureURL())
         XCTAssertEqual(snapshot.index.schemaVersion, 1)
