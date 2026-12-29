@@ -5,8 +5,8 @@
    "sha256": "2d5115a241a2c41ecc3a08d9b58b9c990da18749d16ab767d8c6845675541d03"
   },
   "mit_devices.json": {
-   "count": 4173,
-   "sha256": "a56ccb17318bdd4bad053de975075363ed8a422ca0501159094b66c87e27c55b"
+   "count": 4137,
+   "sha256": "d08587761ee2a9fc04d077ce505c5288981c20cd877764896d656033c3e0c6bb"
   },
   "mobile_checks.json": {
    "count": 146,
@@ -21,7 +21,7 @@
    "sha256": "75ae4d99632f62755438a663891e9a2441aec0553ed2189b8afc19c5f43bea86"
   }
  },
- "generated_at": "2026-12-28T15:48:11Z",
+ "generated_at": "2026-12-29T16:41:22Z",
  "quarantine_count": 2,
  "regions": {
   "Abruzzo": {
@@ -148,8 +148,8 @@
  "schema_version": 1,
  "sources": {
   "mit": {
-   "count": 4173,
-   "fetched_at": "2026-11-20T05:00:19Z",
+   "count": 4137,
+   "fetched_at": "2026-12-29T16:41:05Z",
    "via": "mirror"
   },
   "polizia_fixed_auto": {
