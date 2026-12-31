@@ -31306,36 +31306,6 @@
    "versione": "512D+"
   },
   {
-   "codice_accertatore": "CMGRP008",
-   "codice_catastale": "B497",
-   "data_decreto": "2025-12-09",
-   "ente": "CAMPAGNATICO POLIZIA MUNICIPALE",
-   "id": 9876,
-   "marca": "SODI SCIENTIFICA SRL",
-   "matricola": "954624",
-   "modello": "AUTOVELOX 106",
-   "n_decreto": "476",
-   "note": "RILEVATORE",
-   "tipo": "sconosciuto",
-   "tipo_raw": "AUTOVELOX",
-   "versione": "106"
-  },
-  {
-   "codice_accertatore": "CMGRP008",
-   "codice_catastale": "B497",
-   "data_decreto": "2025-12-09",
-   "ente": "CAMPAGNATICO POLIZIA MUNICIPALE",
-   "id": 9877,
-   "marca": "SODI SCIENTIFICA SRL",
-   "matricola": "955605",
-   "modello": "AUTOVELOX 106",
-   "n_decreto": "476",
-   "note": "CPU",
-   "tipo": "sconosciuto",
-   "tipo_raw": "AUTOVELOX",
-   "versione": "106"
-  },
-  {
    "codice_accertatore": "CMPEP213",
    "codice_catastale": "I482",
    "data_decreto": "2025-10-02",
@@ -62054,7 +62024,37 @@
    "tipo": "sconosciuto",
    "tipo_raw": "AUTOVELOX",
    "versione": "TCS"
+  },
+  {
+   "codice_accertatore": "CMGRP008",
+   "codice_catastale": "B497",
+   "data_decreto": null,
+   "ente": "Polizia Locale Campagnatico",
+   "id": 20568,
+   "marca": "ENGINE S.p.A.",
+   "matricola": "Stazione iniziale AR0343K Stazione finale AR0344K",
+   "modello": "CELERITAS MVD 2022",
+   "n_decreto": "Omologazione n. 125",
+   "note": "S.S. 223 dal Km 16+900 circa al Km 15+070 circa dir. Grosseto",
+   "tipo": "media",
+   "tipo_raw": "Velocità media",
+   "versione": "1.0"
+  },
+  {
+   "codice_accertatore": "CMGRP008",
+   "codice_catastale": "B497",
+   "data_decreto": null,
+   "ente": "Polizia Locale Campagnatico",
+   "id": 20569,
+   "marca": "Sodi Scientifica S.r.l.",
+   "matricola": "Matricola CPU 955605 Matricola rilevatore 954624",
+   "modello": "AUTOVELOX 106",
+   "n_decreto": "Omologazione n. 125",
+   "note": "Velocità istantanea temporanea presidiata",
+   "tipo": "sconosciuto",
+   "tipo_raw": "Velocità istantanea",
+   "versione": "106"
   }
  ],
- "fetched_at": "2026-12-29T16:41:05Z"
+ "fetched_at": "2026-12-31T05:00:10Z"
 }
